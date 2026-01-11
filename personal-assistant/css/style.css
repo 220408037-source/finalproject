@@ -1,0 +1,598 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+}
+
+h1 {
+  color: #333;
+}
+
+input, textarea {
+  padding: 8px;
+  width: 250px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  background-color: white;
+  max-width: 400px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ===== DASHBOARD CARDS COLORS ===== */
+.dashboard-card {
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+  border-left: 6px solid #3b82f6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:nth-child(2) {
+  background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+  border-left-color: #8b5cf6;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* ===== DASHBOARD LINKS AS BUTTONS ===== */
+.dashboard-card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #22c55e;
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.dashboard-card a:hover {
+  background: #16a34a;
+  text-decoration: none;
+}
+
+/* ===== HELLO TEXT ===== */
+h2 {
+  color: #1f2937;
+}
+
+h2::after {
+  content: " 👋";
+}
+
+/* ===== LOGOUT BUTTON ===== */
+#logoutBtn {
+  background: #ef4444;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 20px;
+}
+
+#logoutBtn:hover {
+  background: #dc2626;
+}
+
+/* ===== BACKGROUND GRADIENT ===== */
+body {
+  background: linear-gradient(
+    135deg,
+    #f0f9ff 0%,
+    #fdf2f8 50%,
+    #f0fdf4 100%
+  );
+}
+
+/* ===== CONTAINER GLASS EFFECT ===== */
+.container {
+  backdrop-filter: blur(4px);
+}
+
+/* ===== DREAMY PINK GALAXY BACKGROUND ===== */
+body {
+  background:
+    radial-gradient(1.5px 1.5px at 10% 20%, rgba(255,255,255,0.9), transparent),
+    radial-gradient(1px 1px at 25% 70%, rgba(255,255,255,0.8), transparent),
+    radial-gradient(2px 2px at 40% 35%, rgba(255,182,193,0.7), transparent),
+    radial-gradient(2px 2px at 55% 80%, rgba(255,105,180,0.6), transparent),
+    radial-gradient(2.5px 2.5px at 75% 30%, rgba(221,160,221,0.7), transparent),
+    radial-gradient(3px 3px at 85% 60%, rgba(186,85,211,0.6), transparent),
+    linear-gradient(135deg,
+      #2b0a3d,
+      #4b146b,
+      #7a1fa2,
+      #ff8fb1
+    );
+  min-height: 100vh;
+}
+
+/* ===== GLASS CONTAINER (SOFT PINK) ===== */
+.container {
+  background: rgba(255, 240, 248, 0.78);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 35px 70px rgba(0,0,0,0.35);
+  border-radius: 18px;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top left, rgba(255,182,193,0.35), transparent 45%);
+  pointer-events: none;
+}
+
+.signup-link {
+  color: #ff8fb1;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== WELCOME + AVATAR ===== */
+.welcome-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8fb1, #7a1fa2);
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* ===== APP HEADER ===== */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.app-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* ===== DASHBOARD GRID ===== */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ===== DASHBOARD CARD ===== */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  position: relative;
+}
+
+.dashboard-card h3 {
+  margin-bottom: 10px;
+}
+
+/* ===== LEFT COLOR BAR ===== */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  border-radius: 16px 0 0 16px;
+  background: linear-gradient(180deg, #7a1fa2, #ff8fb1);
+}
+
+/* ===== CARD HOVER ANIMATION ===== */
+.card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(0,0,0,0.18);
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.2);
+}
+
+
+/* ===== GRID FOR NOTES ===== */
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+/* ===== TASK LIST ===== */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.task-item span {
+  font-size: 15px;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Placeholder styling */
+input::placeholder {
+  color: #999;
+  opacity: 1;
+}
+
+input {
+  color: #333;
+}
+ 
+.progress-wrapper {
+  margin-top: 20px;
+}
+
+.progress-text {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255,255,255,0.4);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4CAF50, #81C784);
+  transition: width 0.4s ease;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.note-card {
+  padding: 16px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.note-card.yellow { background: #FFF3CD; }
+.note-card.blue { background: #E3F2FD; }
+.note-card.green { background: #E8F5E9; }
+.note-card.pink { background: #FCE4EC; }
+.note-card.violet { background: #ede7f6; }
+.note-card.orange { background: #fff3e0; }
+.note-card.grey   { background: #eceff1; }
+.note-card.beige  { background: #f5f5dc; }
+.note-card.peach  { background: #ffe5d0; }
+
+.note-card:active {
+  cursor: grabbing;
+}
+
+.note-card button {
+  margin-left: 6px;
+}
+
+/* ===== DRAG EFFECT ===== */
+.note-card.dragging {
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+.note-card.dragging {
+  transform: scale(1.05);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+  filter: brightness(1.1);
+}
+
+.note-badge {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+  margin-right: 8px;
+}
+
+.note-badge.school { background: #3f51b5; }
+.note-badge.personal { background: #e91e63; }
+.note-badge.work { background: #4caf50; }
+.note-badge.ideas { background: #ff9800; }
+
+.note-card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    filter 0.35s ease;
+}
+
+.note-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.note-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-clip: padding-box;
+}
+
+.note-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  filter: brightness(1.05);
+}
+
+.note-card.yellow:hover {
+  box-shadow: 0 20px 40px rgba(255, 193, 7, 0.45);
+}
+
+.note-card.blue:hover {
+  box-shadow: 0 20px 40px rgba(33, 150, 243, 0.45);
+}
+
+.note-card.green:hover {
+  box-shadow: 0 20px 40px rgba(76, 175, 80, 0.45);
+}
+
+.note-card.pink:hover {
+  box-shadow: 0 20px 40px rgba(236, 64, 122, 0.45);
+}
+
+.note-card.violet:hover {
+  box-shadow: 0 20px 40px rgba(156, 39, 176, 0.45);
+}
+
+.note-card.orange:hover {
+  box-shadow: 0 20px 40px rgba(255, 152, 0, 0.45);
+}
+
+.note-card.grey:hover {
+  box-shadow: 0 20px 40px rgba(120, 144, 156, 0.45);
+}
+
+.note-card.beige:hover {
+  box-shadow: 0 20px 40px rgba(189, 170, 130, 0.45);
+}
+
+.note-card.peach:hover {
+  box-shadow: 0 20px 40px rgba(255, 138, 101, 0.45);
+}
+
+/* ===== GRADIENT GLOW ===== */
+.note-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(
+    120deg,
+    rgba(255,255,255,0.6),
+    rgba(255,255,255,0.1),
+    rgba(255,255,255,0.6)
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.note-card:hover::before {
+  opacity: 1;
+}
+
+.note-card.yellow::before {
+  background: linear-gradient(120deg, #fff3cd, #ffe082, #fff3cd);
+}
+
+.note-card.blue::before {
+  background: linear-gradient(120deg, #e3f2fd, #90caf9, #e3f2fd);
+}
+
+.note-card.green::before {
+  background: linear-gradient(120deg, #e8f5e9, #a5d6a7, #e8f5e9);
+}
+
+.note-card.pink::before {
+  background: linear-gradient(120deg, #fce4ec, #f48fb1, #fce4ec);
+}
+
+.note-card.violet::before {
+  background: linear-gradient(120deg, #ede7f6, #b39ddb, #ede7f6);
+}
+
+.note-card.orange::before {
+  background: linear-gradient(120deg, #fff3e0, #ffcc80, #fff3e0);
+}
+
+.note-card.grey::before {
+  background: linear-gradient(120deg, #eceff1, #b0bec5, #eceff1);
+}
+
+.note-card.beige::before {
+  background: linear-gradient(120deg, #f5f5dc, #e6d8ad, #f5f5dc);
+}
+
+.note-card.peach::before {
+  background: linear-gradient(120deg, #ffe5d0, #ffb199, #ffe5d0);
+}
+
+/* ===== STAR BACKGROUND ===== */
+.stars {
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, white, transparent),
+    radial-gradient(1px 1px at 80% 70%, white, transparent),
+    radial-gradient(1px 1px at 50% 50%, white, transparent),
+    radial-gradient(1px 1px at 10% 90%, white, transparent),
+    radial-gradient(1px 1px at 90% 10%, white, transparent);
+  background-size: 300px 300px;
+  animation: starMove 60s linear infinite;
+  z-index: -1;
+  opacity: 0.6;
+}
+
+@keyframes starMove {
+  from { background-position: 0 0; }
+  to   { background-position: 1000px 500px; }
+}
+
+.card.selected {
+  outline: 2px solid rgba(255,255,255,0.8);
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.25);
+}
+
+.progress-fill {
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #7a1fa2, #ff8fb1);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+
+.top-nav {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.top-nav a {
+  font-size: 22px;
+  text-decoration: none;
+  background: rgba(255,255,255,0.35);
+  padding: 8px 12px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-nav a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+}
+
+
+.logout-btn {
+  background: rgba(255,255,255,0.35);
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+}
